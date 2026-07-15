@@ -1,0 +1,97 @@
+[
+    {
+      "id": "R1",
+      "type": "linear",
+      "stops": [
+        {"name": "Kalanki", "distance_to_next": 1.8},
+        {"name": "Kuleshwor", "distance_to_next": 1.3},
+        {"name": "Balkhu", "distance_to_next": 2.2},
+        {"name": "Tripureshwor", "distance_to_next": 1.8},
+        {"name": "Ratnapark", "distance_to_next": 3.2},
+        {"name": "New Baneshwor", "distance_to_next": 2.7},
+        {"name": "Koteshwor"}
+      ]
+    },
+    {
+      "id": "R2",
+      "type": "linear",
+      "stops": [
+        {"name": "Lagankhel", "distance_to_next": 1.2},
+        {"name": "Jawalakhel", "distance_to_next": 1.1},
+        {"name": "Sanepa", "distance_to_next": 2.0},
+        {"name": "Balkhu", "distance_to_next": 1.8},
+        {"name": "Kuleshwor"}
+      ]
+    },
+    {
+      "id": "R3",
+      "type": "circular",
+      "stops": [
+        {"name": "Koteshwor", "distance_to_next": 1.5},
+        {"name": "Gwarko", "distance_to_next": 2.0},
+        {"name": "Satdobato", "distance_to_next": 1.4},
+        {"name": "Lagankhel", "distance_to_next": 1.2},
+        {"name": "Jawalakhel", "distance_to_next": 1.1},
+        {"name": "Sanepa", "distance_to_next": 2.8},
+        {"name": "Balkhu", "distance_to_next": 4.5},
+        {"name": "Kalanki", "distance_to_next": 2.0},
+        {"name": "Balaju", "distance_to_next": 2.0},
+        {"name": "Basundhara", "distance_to_next": 2.5},
+        {"name": "Chabahil", "distance_to_next": 2.1},
+        {"name": "Sinamangal", "distance_to_next": 1.7},
+        {"name": "Airport", "distance_to_next": 3.0},
+        {"name": "Bouddha", "distance_to_next": 1.9},
+        {"name": "Jorpati", "distance_to_next": 2.6},
+        {"name": "Maharajgunj", "distance_to_next": 3.5},
+        {"name": "Thamel", "distance_to_next": 3.2},
+        {"name": "Ratnapark", "distance_to_next": 2.7},
+        {"name": "New Baneshwor", "distance_to_next": 1.5}
+      ]
+    },
+    {
+      "id": "R4",
+      "type": "linear",
+      "stops": [
+        {"name": "Sinamangal", "distance_to_next": 1.7},
+        {"name": "Airport", "distance_to_next": 2.5},
+        {"name": "Bouddha", "distance_to_next": 2.0},
+        {"name": "Jorpati", "distance_to_next": 2.3},
+        {"name": "Chabahil", "distance_to_next": 2.0},
+        {"name": "Maharajgunj"}
+      ]
+    },
+    {
+      "id": "R5",
+      "type": "linear",
+      "stops": [
+        {"name": "Balaju", "distance_to_next": 2.0},
+        {"name": "Gongabu", "distance_to_next": 2.0},
+        {"name": "Basundhara", "distance_to_next": 2.5},
+        {"name": "Maharajgunj", "distance_to_next": 2.8},
+        {"name": "Thamel", "distance_to_next": 2.5},
+        {"name": "Ratnapark"}
+      ]
+    },
+    {
+      "id": "R6",
+      "type": "linear",
+      "stops": [
+        {"name": "Pepsicola", "distance_to_next": 2.0},
+        {"name": "Koteshwor", "distance_to_next": 2.5},
+        {"name": "New Baneshwor", "distance_to_next": 2.5},
+        {"name": "Ratnapark", "distance_to_next": 2.0},
+        {"name": "Thamel"}
+      ]
+    },
+    {
+      "id": "R7",
+      "type": "linear",
+      "stops": [
+        {"name": "Satdobato", "distance_to_next": 1.5},
+        {"name": "Lagankhel", "distance_to_next": 1.2},
+        {"name": "Jawalakhel", "distance_to_next": 1.3},
+        {"name": "Sanepa", "distance_to_next": 2.0},
+        {"name": "Tripureshwor"}
+      ]
+    }
+  ]

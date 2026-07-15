@@ -1,0 +1,146 @@
+[
+    {
+      "name": "Kalanki",
+      "x": 120,
+      "y": 420,
+      "congestion_factor": 0.85
+    },
+    {
+      "name": "Kuleshwor",
+      "x": 220,
+      "y": 420,
+      "congestion_factor": 1.00
+    },
+    {
+      "name": "Balkhu",
+      "x": 300,
+      "y": 430,
+      "congestion_factor": 1.10
+    },
+    {
+      "name": "Kirtipur",
+      "x": 180,
+      "y": 650,
+      "congestion_factor": 0.75
+    },
+    {
+      "name": "Tripureshwor",
+      "x": 380,
+      "y": 430,
+      "congestion_factor": 1.35
+    },
+    {
+      "name": "Ratnapark",
+      "x": 500,
+      "y": 380,
+      "congestion_factor": 0.6
+    },
+    {
+      "name": "Thamel",
+      "x": 480,
+      "y": 300,
+      "congestion_factor": 0.65
+    },
+    {
+      "name": "New Baneshwor",
+      "x": 600,
+      "y": 430,
+      "congestion_factor": 1.40
+    },
+    {
+      "name": "Koteshwor",
+      "x": 780,
+      "y": 430,
+      "congestion_factor": 0.7
+    },
+    {
+      "name": "Pepsicola",
+      "x": 900,
+      "y": 430,
+      "congestion_factor": 1.05
+    },
+    {
+      "name": "Sinamangal",
+      "x": 700,
+      "y": 380,
+      "congestion_factor": 1.20
+    },
+    {
+      "name": "Airport",
+      "x": 720,
+      "y": 300,
+      "congestion_factor": 0.90
+    },
+    {
+      "name": "Gwarko",
+      "x": 760,
+      "y": 520,
+      "congestion_factor": 1.15
+    },
+    {
+      "name": "Satdobato",
+      "x": 720,
+      "y": 600,
+      "congestion_factor": 1.10
+    },
+    {
+      "name": "Lagankhel",
+      "x": 650,
+      "y": 650,
+      "congestion_factor": 1.20
+    },
+    {
+      "name": "Jawalakhel",
+      "x": 600,
+      "y": 600,
+      "congestion_factor": 1.00
+    },
+    {
+      "name": "Sanepa",
+      "x": 520,
+      "y": 580,
+      "congestion_factor": 0.95
+    },
+    {
+      "name": "Balaju",
+      "x": 350,
+      "y": 180,
+      "congestion_factor": 1.10
+    },
+    {
+      "name": "Gongabu",
+      "x": 550,
+      "y": 150,
+      "congestion_factor": 1.25
+    },
+    {
+      "name": "Basundhara",
+      "x": 700,
+      "y": 150,
+      "congestion_factor": 1.15
+    },
+    {
+      "name": "Maharajgunj",
+      "x": 620,
+      "y": 240,
+      "congestion_factor": 1.20
+    },
+    {
+      "name": "Chabahil",
+      "x": 750,
+      "y": 220,
+      "congestion_factor": 1.35
+    },
+    {
+      "name": "Bouddha",
+      "x": 820,
+      "y": 200,
+      "congestion_factor": 1.10
+    },
+    {
+      "name": "Jorpati",
+      "x": 900,
+      "y": 180,
+      "congestion_factor": 0.95
+    }
+  ]
