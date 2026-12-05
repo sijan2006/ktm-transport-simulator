@@ -4,7 +4,7 @@ A Python desktop app for exploring a sample Kathmandu Valley bus network. Watch 
 
 The default network defines **24 stops, 7 routes, and 31 simulated vehicles**. It runs locally with Tkinter and needs no API keys, database, or external map service.
 
-![Tkinter map and route planner showing a trip from Pepsicola to Gwarko with one transfer at Koteshwor](docs/simulator.png)
+![Tkinter map and route planner showing a trip from Pepsicola to Gwarko with one transfer at Koteshwor](simulator.png)
 
 *Example: a simulated trip from Pepsicola to Gwarko. The highlighted path and travel times are not live transit directions.*
 
